@@ -1,0 +1,426 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+    min-height: 100vh;
+}
+
+/* Sidebar - Responsive */
+.sidebar {
+    width: 190px;
+    height: 100vh;
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+    left: -250px; /* Hidden by default on mobile */
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.sidebar.active {
+    left: 0; /* Visible when active */
+}
+
+.sidebar h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background: #555;
+    transition: 0.3s ease;
+}
+
+.sidebar .logout:hover {
+    color: rgb(255, 76, 76);
+    font-weight: bold;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none; /* Hidden on desktop */
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1100;
+    background: #333;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.dark-mode-toggle {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.dark-mode-toggle .switch {
+    margin-right: 10px;
+}
+
+/* Header Design - Responsive */
+header {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Toggle Switch Style */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+    margin-left: 10px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: black;
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+/* Content Design - Responsive */
+.content {
+    margin-left: 240px;
+    padding: 20px;
+    width: calc(100% - 240px);
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* Profile Container - Responsive */
+.profile-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Left Side: Profile Picture - Responsive */
+.profile-left {
+    flex: 1;
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+}
+
+.profile-img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    border: 3px solid #333;
+    object-fit: cover;
+}
+
+.upload-btn {
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    background: #28a745;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 16px;
+}
+
+.upload-btn:hover {
+    background: #218838;
+}
+
+/* Right Side: User Details - Responsive */
+.profile-right {
+    flex: 2;
+    width: 100%;
+}
+
+.user-details label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.user-details span {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 15px;
+    word-break: break-word;
+}
+
+.user-details input {
+    display: none;
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Active Status */
+.active-status {
+    color: green;
+    font-weight: bold;
+}
+
+/* Buttons - Responsive */
+.change-password {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border: none;
+    background: #dc3545;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 250px;
+    font-size: 16px;
+}
+
+.change-password:hover {
+    background: #c82333;
+}
+
+.edit-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 12px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    max-width: 250px;
+}
+
+.edit-btn:hover {
+    background: #218838;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+    background: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .sidebar {
+    background: #1e1e1e;
+}
+
+.dark-mode .sidebar a {
+    color: #fff;
+}
+
+.dark-mode .sidebar a:hover {
+    background: #333;
+}
+
+.dark-mode header {
+    background: #333;
+    color: #fff;
+}
+
+.dark-mode .profile-container {
+    background: #1e1e1e;
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.dark-mode .profile-img {
+    border: 3px solid #fff;
+}
+
+.dark-mode input {
+    background: #333;
+    color: #fff;
+    border: 1px solid #555;
+}
+
+.dark-mode .upload-btn {
+    background: #218838;
+}
+
+.dark-mode .upload-btn:hover {
+    background: #1a6f2a;
+}
+
+.dark-mode .change-password {
+    background: #bb2d3b;
+}
+
+.dark-mode .change-password:hover {
+    background: #9a1c2a;
+}
+
+.dark-mode .edit-btn {
+    background: #218838;
+}
+
+.dark-mode .edit-btn:hover {
+    background: #1a6f2a;
+}
+
+/* Responsive Media Queries */
+@media screen and (min-width: 768px) {
+    .profile-container {
+        flex-direction: row;
+        width: 80%;
+        gap: 40px;
+    }
+    
+    .profile-left {
+        width: auto;
+    }
+    
+    .user-details label {
+        font-size: 18px;
+    }
+    
+    .user-details span {
+        font-size: 24px;
+    }
+}
+
+/* Desktop view - sidebar always visible */
+@media screen and (min-width: 769px) {
+    
+    .sidebar {
+        left: 0;
+    }
+    
+    .content {
+        margin-left: 240px;
+        width: calc(100% - 240px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    h3 {
+        margin-left: 60px;
+    }
+    .sidebar {
+        left: -250px;
+    }
+    
+    .sidebar.active {
+        left: 0;
+    }
+    
+    .hamburger {
+        display: block;
+    }
+    
+    .content {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    header {
+        padding: 15px 10px;
+        font-size: 16px;
+    }
+    
+    .user-details span {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .profile-container {
+        width: 95%;
+        padding: 15px;
+    }
+    
+    .user-details label {
+        font-size: 15px;
+    }
+    
+    .user-details span {
+        font-size: 16px;
+    }
+    
+    .upload-btn, 
+    .change-password, 
+    .edit-btn {
+        font-size: 14px;
+        padding: 8px;
+    }
+}

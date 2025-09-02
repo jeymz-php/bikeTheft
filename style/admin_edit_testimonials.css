@@ -1,0 +1,330 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    display: flex;
+    background: #f8f9fa;
+    color: #333;
+    transition: 0.3s;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 190px;
+    height: 100vh;
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #444;
+    font-size: 18px;
+}
+
+.sidebar .logout:hover {
+    color: rgb(255, 76, 76);
+    font-weight: bold;
+}
+
+.dark-mode-toggle {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.dark-mode-toggle .switch {
+    margin-right: 10px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+    margin-left: 10px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: black;
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 15px;
+    background-color: #f0f0f0;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s;
+}
+.back-button:hover {
+    background-color: #e0e0e0;
+}
+.dark-mode .back-button {
+    background-color: #444;
+    color: #fff;
+    border-color: #555;
+}
+.dark-mode .back-button:hover {
+    background-color: #555;
+}
+.status-visible {
+    color: green;
+    font-weight: bold;
+}
+.status-hidden {
+    color: #888;
+    font-style: italic;
+}
+.actions a {
+    margin-right: 8px;
+    text-decoration: none;
+}
+.actions a:hover {
+    text-decoration: underline;
+}
+
+/* admin_edit_testimonials.css */
+.testimonials-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonials-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.testimonials-title {
+    font-size: 24px;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.testimonials-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.testimonials-table thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.testimonials-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.testimonials-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.testimonials-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.testimonials-table tbody tr:hover {
+    background-color: var(--hover-bg);
+}
+
+/* Status badges */
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-visible {
+    background-color: rgba(46, 204, 113, 0.1);
+    color: #2ecc71;
+}
+
+.status-hidden {
+    background-color: rgba(149, 165, 166, 0.1);
+    color: #95a5a6;
+}
+
+/* Star rating */
+.star-rating {
+    white-space: nowrap;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.star-rating .active {
+    color: #f1c40f;
+}
+
+.star-rating .inactive {
+    color: #ecf0f1;
+}
+
+/* Action buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.action-btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.action-btn i {
+    font-size: 14px;
+}
+
+.btn-show {
+    background-color: rgba(52, 152, 219, 0.1);
+    color: #3498db;
+}
+
+.btn-show:hover {
+    background-color: rgba(52, 152, 219, 0.2);
+}
+
+.btn-hide {
+    background-color: rgba(241, 196, 15, 0.1);
+    color: #f39c12;
+}
+
+.btn-hide:hover {
+    background-color: rgba(241, 196, 15, 0.2);
+}
+
+.btn-delete {
+    background-color: rgba(231, 76, 60, 0.1);
+    color: #e74c3c;
+}
+
+.btn-delete:hover {
+    background-color: rgba(231, 76, 60, 0.2);
+}
+
+/* Empty state */
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-light);
+}
+
+.empty-state i {
+    font-size: 50px;
+    margin-bottom: 15px;
+    color: var(--border-color);
+}
+
+.empty-state p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .testimonials-table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Dark mode adjustments */
+.dark-mode .testimonials-table {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.dark-mode .testimonials-table thead {
+    background-color: var(--primary-dark);
+}
+
+.dark-mode .star-rating .inactive {
+    color: #4a4a4a;
+}

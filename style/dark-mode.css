@@ -1,0 +1,186 @@
+/* General Dark Mode Styles */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+body.dark-mode h1, body.dark-mode h2,
+body.dark-mode h3 {
+    color: white;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+    background-color: #121212;
+}
+
+body.dark-mode .navbar a {
+    color: #ffffff;
+}
+
+body.dark-mode .navbar a:hover {
+    background-color: black;
+}
+
+/* Subscription Plan Section - Dark Mode */
+body.dark-mode .subscription-plans {
+    background-color: #121212;
+}
+
+body.dark-mode .plan {
+    background-color: #1f1f1f;
+    border: none; /* Removes the white border */
+}
+
+body.dark-mode .plan p {
+    color: white;
+}
+
+body.dark-mode .plan button {
+    background-color: #121212;
+}
+
+body.dark-mode .plan button:hover {
+    font-size: 24px;
+}
+
+body.dark-mode .plans-container {
+    box-shadow: none;
+}
+
+/* Hero Section */
+body.dark-mode .hero {
+    background-color: #1c1c1c;
+}
+
+body.dark-mode .hero-content h1,
+body.dark-mode .hero-content p {
+    color: #ffffff;
+}
+
+body.dark-mode .hero-content button {
+    background-color: #1f1f1f;
+}
+
+body.dark-mode .hero-content button:hover {
+    font-size: 24px;
+    background-color: #121212;
+    transition: 0.3s ease;
+}
+
+/* About Us Section */
+body.dark-mode .about-us {
+    background-color: #121212;
+}
+
+body.dark-mode .about-us h2,
+body.dark-mode .about-us p {
+    color: #ffffff;
+}
+
+/* Modal Container */
+body.dark-mode .modal-box {
+    background-color: #333333;
+    color: #fff;
+}
+
+body.dark-mode .modal-box p {
+    color: #fff;
+}
+
+body.dark-mode .modal-box input,
+body.dark-mode .modal-box button {
+    background-color: #626262;
+    color: #fff;
+    border: 2px solid #444;
+}
+
+body.dark-mode #signup-message {
+    background-color: #333333;
+}
+
+body.dark-mode input::placeholder {
+    color: white;
+}
+
+/* User Testimonial */
+body.dark-mode .testimonials {
+    background-color: #121212;
+}
+
+body.dark-mode .card {
+    background-color: #1f1f1f;
+}
+
+body.dark-mode form button {
+    background-color: #1f1f1f;
+}
+
+/* Our Location */
+body.dark-mode .our-location {
+    background-color: #121212;
+}
+
+/* Footer */
+body.dark-mode .footer {
+    background-color: #1f1f1f;
+}
+
+body.dark-mode .footer p {
+    color: #ffffff;
+}
+
+body.dark-mode .footer-logo h4 {
+    color: #ffffff;
+}
+
+body.dark-mode .footer-socials a {
+    color: #ffffff;
+}
+
+/* Contact Section */
+body.dark-mode .contact-us {
+    background-color: #121212;
+}
+
+body.dark-mode .contact-us h2,
+body.dark-mode .contact-us p {
+    color: #ffffff;
+}
+
+body.dark-mode .footer-bottom p {
+    color: #ffffff;
+}
+
+body.dark-mode .back-to-top {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Links in Dark Mode */
+body.dark-mode .footer-account a {
+    color: #ffffff;
+}
+
+/* Footer */
+body.dark-mode .footer-about h4,
+body.dark-mode .footer-location h4,
+body.dark-mode .footer-contact h4,
+body.dark-mode .footer-account h4 {
+    color: white;
+}
+
+body.dark-mode .footer-bottom {
+    background-color: #121212;
+}
+
+/* Switch (Dark Mode Toggle) */
+body.dark-mode .switch input:checked + .slider {
+    background-color: #4f4f4f;
+}
+
+body.dark-mode .switch .slider {
+    background-color: #bbb;
+}

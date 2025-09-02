@@ -1,0 +1,360 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 190px;
+    height: 100vh;
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    transition: transform 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.sidebar h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background: #555;
+    transition: 0.3s ease;
+}
+
+.sidebar .logout:hover {
+    color: rgb(255, 76, 76);
+    font-weight: bold;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1100;
+    background: #333;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Dark Mode Toggle */
+.dark-mode-toggle {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.dark-mode-toggle .switch {
+    margin-right: 10px;
+}
+
+/* Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+    margin-left: 10px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: black;
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+/* Content */
+.content {
+    margin-left: 230px;
+    padding: 20px;
+    width: calc(100% - 230px);
+    overflow-y: auto;
+    transition: background 0.3s, color 0.3s, margin-left 0.3s;
+}
+
+/* Map Container */
+.map-container {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.map-container h4 {
+    margin-bottom: 10px;
+}
+
+#map {
+    width: 100%;
+    height: 300px;
+    background-color: #ddd;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Box Styling */
+.box {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Button */
+.btn {
+    display: block;
+    background: #518B34;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #333;
+    transition: 0.3s;
+}
+
+/* Sensor Data */
+.sensor-container {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Go to Controls Button */
+.go-to-controls {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.go-to-controls:hover {
+    background: #0056b3;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .sidebar {
+    background: #1e1e1e;
+}
+
+body.dark-mode .sidebar a {
+    color: #e0e0e0;
+}
+
+body.dark-mode .sidebar a:hover {
+    background: #333;
+}
+
+body.dark-mode .content {
+    background-color: #222;
+    color: #e0e0e0;
+}
+
+body.dark-mode .box {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .hamburger {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+/* Payment History Styles */
+.payment-history {
+    overflow-x: auto;
+}
+
+.payment-history table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.payment-history th, 
+.payment-history td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.payment-history th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.status-pending {
+    background-color: #FFF3CD;
+    color: #856404;
+}
+
+.status-approved {
+    background-color: #D4EDDA;
+    color: #155724;
+}
+
+.status-rejected {
+    background-color: #F8D7DA;
+    color: #721C24;
+}
+
+.view-proof {
+    color: #518B34;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.view-proof:hover {
+    text-decoration: underline;
+}
+
+/* Dark Mode Styles for Payment History */
+body.dark-mode .payment-history th {
+    background-color: #2d2d2d;
+}
+
+body.dark-mode .payment-history td {
+    border-bottom: 1px solid #444;
+}
+
+body.dark-mode .status-pending {
+    background-color: #3a2e05;
+    color: #ffd351;
+}
+
+body.dark-mode .status-approved {
+    background-color: #1e4620;
+    color: #5cb85c;
+}
+
+body.dark-mode .status-rejected {
+    background-color: #4a1a21;
+    color: #ff6b6b;
+}
+
+body.dark-mode .view-proof {
+    color: #7abf7a;
+}
+
+@media screen and (max-width: 768px) {
+    .payment-history table {
+        font-size: 14px;
+    }
+    
+    .payment-history th, 
+    .payment-history td {
+        padding: 8px;
+    }
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    h3 {
+        margin-left: 60px;
+    }
+    
+    .sidebar {
+        transform: translateX(-100%);
+    }
+    
+    .sidebar.active {
+        transform: translateX(0);
+    }
+    
+    .hamburger {
+        display: block;
+    }
+    
+    .content {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    /* Prevent content scrolling when sidebar is open */
+    body.sidebar-active {
+        overflow: hidden;
+    }
+}

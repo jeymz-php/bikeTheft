@@ -1,0 +1,166 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background: rgb(23, 32, 42);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 1000; /* Ensures the navbar stays on top */
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 24px;
+    color: #fff;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #fff !important;
+}
+
+.nav-link:hover {
+    color: #518B34 !important;
+}
+
+/* Dark Mode Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+    margin-left: 10px; /* Add spacing from the nav items */
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+.welcome-title {
+    font-size: 64px; /* Increase the font size */
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.welcome-subtitle {
+    font-size: 40px; /* Slightly bigger than before */
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.learn-more-btn {
+    font-size: 18px; /* Increase the font size */
+    font-weight: 600; /* Make it slightly bolder */
+    padding: 12px 24px; /* Adjust padding for a balanced look */
+    background-color: #518B34; /* Keep it consistent with your theme */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.learn-more-btn:hover {
+    background-color: #406628; /* Darker green on hover */
+}
+
+input:checked + .slider {
+    background-color: black;
+}
+
+input:checked + .slider:before {
+    transform: translateX(18px);
+}
+
+
+.content-section {
+    padding: 80px 0;
+}
+
+.footer {
+    background: #f8f9fa;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.home-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    width: 100%;
+    color: #fff;
+}
+
+.form-check-label {
+    color: #fff;
+}
+
+.btn-send {
+    background-color: #518B34 !important;
+    border-color: #518B34 !important;
+    color: white !important;
+}
+
+.btn-send:hover {
+    background-color: #406927 !important;
+    border-color: #406927 !important;
+}
+
+.location {
+    display: block !important;
+    visibility: visible !important;
+}
+
+.location iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+    display: block;
+}
+
+.footer-account h6 {
+    color: #518B34;
+    margin-bottom: 10px;
+}
+
+.footer-account p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.footer-account a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+.footer-account a:hover {
+    color: #518B34;
+}

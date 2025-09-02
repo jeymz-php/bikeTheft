@@ -1,0 +1,288 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.1s;
+}
+
+/* Sidebar Design */
+.sidebar {
+    width: 190px;
+    height: 100vh;
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar h5 {
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.sidebar a:hover {
+    background: #555;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+
+.sidebar .logout:hover {
+    color: rgb(255, 72, 72);
+    font-weight: bold;
+}
+
+/* Header Design */
+header {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between; /* Push items to opposite sides */
+    align-items: center; /* Center items vertically */
+}
+
+/* Dark Mode Label */
+.dark-mode-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* Toggle Switch Style */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+    margin-left: 10px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+/* Content Design */
+.content {
+    margin-left: 240px;
+    padding: 20px;
+    width: calc(98% - 210px);
+    box-sizing: border-box;
+}
+
+/* Profile Container */
+.profile-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin: 5% auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Left Side: Profile Picture */
+.profile-left {
+    flex: 1;
+    text-align: center;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 3px solid #333;
+}
+
+.upload-btn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+}
+
+.upload-btn:hover {
+    background: #0056b3;
+}
+
+/* Right Side: User Details */
+.profile-right {
+    flex: 2;
+    text-align: left;
+}
+
+.user-details label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.user-details span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.user-details input {
+    display: none; /* Initially hidden */
+    width: 100%;
+    padding: 5px;
+    font-size: 24px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Active Status */
+.active-status {
+    color: green;
+    font-weight: bold;
+}
+
+/* Change Password Button */
+.change-password {
+    display: block;
+    margin: 10px auto;
+    padding: 8px 15px;
+    border: none;
+    background: #dc3545;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.change-password:hover {
+    background: #c82333;
+}
+
+/* Edit Button */
+.edit-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 200px;
+}
+
+.edit-btn:hover {
+    background: #218838;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+    background: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .sidebar {
+    background: #1e1e1e;
+}
+
+.dark-mode .sidebar a {
+    color: #fff;
+}
+
+.dark-mode .sidebar a:hover {
+    background: #333;
+}
+
+.dark-mode header {
+    background: #333;
+}
+
+.dark-mode .profile-container {
+    background: #1e1e1e;
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode .profile-img {
+    border: 3px solid #fff;
+}
+
+.dark-mode input {
+    background: #333;
+    color: #fff;
+    border: 1px solid #555;
+}
+
+.dark-mode .upload-btn {
+    background: #0056b3;
+}
+
+.dark-mode .upload-btn:hover {
+    background: #004494;
+}
+
+.dark-mode .change-password {
+    background: #bb2d3b;
+}
+
+.dark-mode .change-password:hover {
+    background: #9a1c2a;
+}
+
+.dark-mode .edit-btn {
+    background: #218838;
+}
+
+.dark-mode .edit-btn:hover {
+    background: #1a6f2a;
+}

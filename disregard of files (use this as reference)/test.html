@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <div class="container">
+        <img src="uploads/lolologo.png" alt="Logo" class="logo">
+        <h2>SIGN UP</h2>
+        <input type="text" placeholder="Full Name">
+        <input type="text" placeholder="Username">
+        <input type="email" placeholder="Email">
+        <div class="contact-number">
+            <span>+63</span>
+            <input type="tel" placeholder="Your Contact Number">
+        </div>
+        <div class="password-container">
+            <input type="password" id="password" placeholder="Password">
+            <button type="button" class="toggle-password" onclick="togglePassword('password')">SHOW</button>
+        </div>
+        <div class="password-container">
+            <input type="password" id="confirm-password" placeholder="Confirm Password">
+            <button type="button" class="toggle-password" onclick="togglePassword('confirm-password')">SHOW</button>
+        </div>
+        <div>
+            <input type="checkbox"> I've read and agree with the <a href="#" onclick="openModal()">Terms of Service and Privacy Policy</a>
+        </div>
+        <button>SIGN UP</button>
+    </div>
+    
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Terms of Service and Privacy Policy</h2>
+            <p>This is where the terms and privacy policy details will go.</p>
+        </div>
+    </div>
+    
+    <script>
+        function togglePassword(fieldId) {
+            const field = document.getElementById(fieldId);
+            if (field.type === "password") {
+                field.type = "text";
+            } else {
+                field.type = "password";
+            }
+        }
+        
+        function openModal() {
+            document.getElementById("modal").style.display = "block";
+        }
+        
+        function closeModal() {
+            document.getElementById("modal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

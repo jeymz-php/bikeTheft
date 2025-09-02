@@ -1,0 +1,36 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.navbar {
+    background: rgb(23, 32, 42);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+    font-weight: 600;
+    font-size: 24px;
+    color: #fff;
+}
+.nav-link {
+    font-weight: 500;
+    color: #fff !important;
+}
+.nav-link:hover {
+    color: #007bff !important;
+}
+.content-section {
+    padding: 80px 0;
+}
+.footer {
+    background: #f8f9fa;
+    padding: 20px 0;
+    text-align: center;
+}
+.home-section {
+    display: flex;
+    justify-content: center; /* Centers content horizontally */
+    align-items: center; /* Centers content vertically */
+    text-align: center; /* Ensures text is centered */
+    min-height: 100vh; /* Makes sure the section takes full viewport height */
+    width: 100%;
+    color: #fff;
+}
